@@ -120,4 +120,47 @@ export const PROJECTS: Project[] = [
       },
     ],
   },
+  {
+    id: 'taskflow-todo-mvp',
+    title: 'TaskFlow – To-Do List MVP',
+    description:
+      'A task management application that helps users organize their work by creating, editing, deleting, and completing tasks through an intuitive interface.',
+    technologies: [
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'Node.js',
+      'Express.js',
+    ],
+    githubUrl:
+      'https://github.com/divyashreems0077-gif/TaskFlow-Todo-MVP',
+    liveDemoUrl:
+      'https://taskflowtodomvp-six.vercel.app/',
+    imageUrl:
+      '/src/assets/images/taskflow/home.png',
+    imageAlt: 'TaskFlow task management dashboard',
+    category: 'Full Stack Web Application',
+    screenshots: [
+      {
+        src: '/src/assets/images/taskflow/home.png',
+        alt: 'TaskFlow home dashboard',
+      },
+      {
+        src: '/src/assets/images/taskflow/add-task.png',
+        alt: 'Task creation interface',
+      },
+      {
+        src: '/src/assets/images/taskflow/task-management.png',
+        alt: 'Task management dashboard',
+      },
+      {
+        src: '/src/assets/images/taskflow/completed-tasks.png',
+        alt: 'Completed tasks view',
+      },
+      {
+        src: '/src/assets/images/taskflow/extra.png',
+        alt: 'Additional TaskFlow application view',
+      },
+    ],
+  },
 ];
