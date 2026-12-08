@@ -62,8 +62,8 @@ export const PROJECTS: Project[] = [
     technologies: ['JavaScript', 'React', 'Supabase', 'HTML', 'CSS'],
     githubUrl:
       'https://github.com/divyashreems0077-gif/Campus-Lost-Found',
-   liveDemoUrl:
-  'https://campuslostfound-883l32i4t-divyashreems0077-1143s-projects.vercel.app',
+    liveDemoUrl:
+      'https://campuslostfound-883l32i4t-divyashreems0077-1143s-projects.vercel.app',
     imageUrl:
       '/src/assets/images/campus-lost-found/home.png',
     imageAlt: 'Campus Lost & Found home page',
@@ -91,15 +91,33 @@ export const PROJECTS: Project[] = [
     id: 'responsive-booking',
     title: 'Responsive Booking',
     description:
-      'A responsive booking website interface designed to provide a user-friendly experience across different screen sizes and devices.',
-    technologies: ['HTML', 'CSS'],
+      'A responsive booking website where users can submit travel bookings, view booking summaries, explore popular destinations, and view booking details. Uses browser local storage to retain submitted bookings.',
+    technologies: ['HTML', 'CSS', 'JavaScript'],
     githubUrl:
       'https://github.com/divyashreems0077-gif/responsive-booking',
     liveDemoUrl:
       'https://responsivebooking-ksopavwhn-divyashreems0077-1143s-projects.vercel.app',
     imageUrl:
-      '/src/assets/images/project_responsive_booking_1795950541652.jpg',
-    imageAlt: 'Responsive Booking interface',
-    category: 'Responsive UI',
+      '/src/assets/images/responsive-booking/home.png',
+    imageAlt: 'Responsive Booking home page',
+    category: 'Responsive Web Application',
+    screenshots: [
+      {
+        src: '/src/assets/images/responsive-booking/home.png',
+        alt: 'Responsive Booking home page and booking form',
+      },
+      {
+        src: '/src/assets/images/responsive-booking/bookings.png',
+        alt: 'Booking details table with submitted bookings',
+      },
+      {
+        src: '/src/assets/images/responsive-booking/destinations.png',
+        alt: 'Popular travel destinations',
+      },
+      {
+        src: '/src/assets/images/responsive-booking/contact.png',
+        alt: 'Responsive Booking contact section',
+      },
+    ],
   },
 ];
