@@ -96,7 +96,7 @@ export const PROJECTS: Project[] = [
     githubUrl:
       'https://github.com/divyashreems0077-gif/responsive-booking',
     liveDemoUrl:
-      'https://responsivebooking-ksopavwhn-divyashreems0077-1143s-projects.vercel.app',
+      'https://responsivebooking-ljhjoh4cp-divyashreems0077-1143s-projects.vercel.app',
     imageUrl:
       '/src/assets/images/responsive-booking/home.png',
     imageAlt: 'Responsive Booking home page',
