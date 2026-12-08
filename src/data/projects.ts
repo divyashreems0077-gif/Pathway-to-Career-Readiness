@@ -58,16 +58,34 @@ export const PROJECTS: Project[] = [
     id: 'campus-lost-found',
     title: 'Campus Lost & Found',
     description:
-      'A campus-focused web application designed to help students manage and report lost and found belongings, with a simple interface for organizing information.',
-    technologies: ['JavaScript', 'HTML', 'CSS'],
+      'A campus-focused web application designed to help students report lost and found belongings, browse reported items, submit claims, and view submitted claims.',
+    technologies: ['JavaScript', 'React', 'Supabase', 'HTML', 'CSS'],
     githubUrl:
       'https://github.com/divyashreems0077-gif/Campus-Lost-Found',
     liveDemoUrl:
       'https://campuslostfound-pw5chi36w-divyashreems0077-1143s-projects.vercel.app',
     imageUrl:
-      '/src/assets/images/project_campus_lost_found_1795950541917.jpg',
-    imageAlt: 'Campus Lost & Found web application',
+      '/src/assets/images/campus-lost-found/home.png',
+    imageAlt: 'Campus Lost & Found home page',
     category: 'Web Application',
+    screenshots: [
+      {
+        src: '/src/assets/images/campus-lost-found/home.png',
+        alt: 'Campus Lost & Found home page',
+      },
+      {
+        src: '/src/assets/images/campus-lost-found/add-item.webp',
+        alt: 'Add Lost & Found Item form',
+      },
+      {
+        src: '/src/assets/images/campus-lost-found/claim-item.webp',
+        alt: 'Claim an item page',
+      },
+      {
+        src: '/src/assets/images/campus-lost-found/claims.png',
+        alt: 'Submitted claims showing student names, item names and locations',
+      },
+    ],
   },
   {
     id: 'responsive-booking',
