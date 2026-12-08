@@ -62,6 +62,8 @@ export const PROJECTS: Project[] = [
     technologies: ['JavaScript', 'HTML', 'CSS'],
     githubUrl:
       'https://github.com/divyashreems0077-gif/Campus-Lost-Found',
+    liveDemoUrl:
+      'https://campuslostfound-pw5chi36w-divyashreems0077-1143s-projects.vercel.app',
     imageUrl:
       '/src/assets/images/project_campus_lost_found_1795950541917.jpg',
     imageAlt: 'Campus Lost & Found web application',
@@ -75,6 +77,8 @@ export const PROJECTS: Project[] = [
     technologies: ['HTML', 'CSS'],
     githubUrl:
       'https://github.com/divyashreems0077-gif/responsive-booking',
+    liveDemoUrl:
+      'https://responsivebooking-ksopavwhn-divyashreems0077-1143s-projects.vercel.app',
     imageUrl:
       '/src/assets/images/project_responsive_booking_1795950541652.jpg',
     imageAlt: 'Responsive Booking interface',
