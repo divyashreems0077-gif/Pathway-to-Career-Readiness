@@ -62,8 +62,8 @@ export const PROJECTS: Project[] = [
     technologies: ['JavaScript', 'React', 'Supabase', 'HTML', 'CSS'],
     githubUrl:
       'https://github.com/divyashreems0077-gif/Campus-Lost-Found',
-    liveDemoUrl:
-      'https://campuslostfound-pw5chi36w-divyashreems0077-1143s-projects.vercel.app',
+   liveDemoUrl:
+  'https://campuslostfound-883l32i4t-divyashreems0077-1143s-projects.vercel.app',
     imageUrl:
       '/src/assets/images/campus-lost-found/home.png',
     imageAlt: 'Campus Lost & Found home page',
