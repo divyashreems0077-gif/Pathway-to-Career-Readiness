@@ -15,7 +15,7 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     id: 'pathway-career-readiness',
-    title: 'Pathway to Career Readiness',
+    title: 'CareerPilot',
     description:
       'A collaborative career readiness platform designed to help students explore career paths, assess their skills, identify skill gaps, access learning resources, and build personalized career roadmaps.',
     technologies: ['React', 'TypeScript', 'Supabase', 'Tailwind CSS'],
